@@ -80,7 +80,6 @@ export default function DetalleViaje() {
     cargarTodo();
   }, [id]);
 
-  // Funciones Itinerario
   const agregarActividad = async () => {
     if (!dia.trim() || !actividad.trim()) {
       alert('Completa día y actividad..');
@@ -204,7 +203,7 @@ export default function DetalleViaje() {
       style={styles.screen}
     >
       <View style={styles.mainWrapper}>
-        {/* Cabecera azul con botón volver y datos del viaje */}
+        {}
         <View style={styles.header}>
           <TouchableOpacity
             style={styles.iconBackBtn}
@@ -228,7 +227,7 @@ export default function DetalleViaje() {
           </View>
         </View>
 
-        {/* Barra de pestañas */}
+        {}
         <View style={styles.tabBar}>
           {tabs.map((tab) => {
             const active = seccion === tab.key;
@@ -333,7 +332,7 @@ export default function DetalleViaje() {
             </View>
           )}
 
-          {/* SECCIÓN EQUIPAJE */}
+          {}
           {seccion === 'equipaje' && (
             <View>
               <View style={styles.formCard}>
@@ -435,10 +434,10 @@ export default function DetalleViaje() {
             </View>
           )}
 
-          {/* SECCIÓN GASTOS */}
+          {}
           {seccion === 'gastos' && (
             <View>
-              {/* Resumen de total gastado */}
+              {}
               <View style={styles.totalCard}>
                 <View>
                   <Text style={styles.totalLabel}>Total gastado</Text>
@@ -520,7 +519,7 @@ export default function DetalleViaje() {
             </View>
           )}
 
-          {/* SECCIÓN RESERVAS */}
+          {}
           {seccion === 'reservas' && (
             <View>
               <View style={styles.formCard}>
@@ -596,7 +595,7 @@ export default function DetalleViaje() {
             </View>
           )}
 
-          {/* Acciones inferiores del viaje */}
+          {}
           <View style={styles.bottomActions}>
             <TouchableOpacity
               style={styles.deleteTripBtn}
