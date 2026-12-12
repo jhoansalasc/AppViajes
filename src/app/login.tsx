@@ -44,7 +44,7 @@ export default function Login() {
       behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
       style={styles.container}
     >
-      {/* Cabecera azul con ícono de viajes */}
+      {}
       <View style={styles.loginHeader}>
         <View style={styles.logoBadge}>
           <Ionicons name="airplane" size={36} color="#2563EB" />
@@ -53,9 +53,9 @@ export default function Login() {
         <Text style={styles.subtitle}>Inicia sesión para gestionar tus viajes</Text>
       </View>
 
-      {/* Tarjeta del formulario */}
+      {}
       <View style={styles.loginContainer}>
-        {/* Campo Email */}
+        {}
         <View style={styles.inputGroup}>
           <Text style={styles.label}>Correo electrónico</Text>
           <View style={styles.inputWrapper}>
@@ -72,7 +72,7 @@ export default function Login() {
           </View>
         </View>
 
-        {/* Campo Contraseña */}
+        {}
         <View style={styles.inputGroup}>
           <Text style={styles.label}>Contraseña</Text>
           <View style={styles.inputWrapper}>
@@ -95,7 +95,7 @@ export default function Login() {
           </View>
         </View>
 
-        {/* Botón Login */}
+        {}
         <TouchableOpacity
           style={[styles.loginButton, loading && styles.loginButtonDisabled]}
           onPress={handleSignin}
@@ -107,7 +107,7 @@ export default function Login() {
           </Text>
         </TouchableOpacity>
 
-        {/* Enlace SignUp */}
+        {}
         <View style={styles.signupGroup}>
           <Text style={styles.signupPrompt}>¿No tienes una cuenta? </Text>
           <TouchableOpacity onPress={() => router.push('/signup')}>
