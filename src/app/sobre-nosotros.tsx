@@ -65,7 +65,7 @@ export default function SobreNosotros() {
         showsVerticalScrollIndicator={false}
       >
         <View style={styles.mainWrapper}>
-          {/* Cabecera */}
+          {}
           <View style={styles.header}>
             <TouchableOpacity
               style={styles.iconBackBtn}
@@ -81,7 +81,7 @@ export default function SobreNosotros() {
             </View>
           </View>
 
-          {/* Tarjeta de identidad de la empresa */}
+          {}
           <View style={styles.companyCard}>
             <View style={styles.brandRow}>
               <View style={styles.logoBadge}>
@@ -117,7 +117,7 @@ export default function SobreNosotros() {
             </View>
           </View>
 
-          {/* Sección: Redes Sociales */}
+          {}
           <View style={styles.sectionHeader}>
             <Text style={styles.sectionTitle}>Síguenos en nuestras redes</Text>
             <Text style={styles.sectionHint}>Ofertas, guías y destinos recomendados</Text>
@@ -142,14 +142,14 @@ export default function SobreNosotros() {
             ))}
           </View>
 
-          {/* Sección: Soporte y Contacto */}
+          {}
           <View style={[styles.sectionHeader, { marginTop: 22 }]}>
             <Text style={styles.sectionTitle}>Soporte al viajero</Text>
             <Text style={styles.sectionHint}>¿Necesitas ayuda con tu cuenta o tu viaje?</Text>
           </View>
 
           <View style={styles.supportCard}>
-            {/* WhatsApp */}
+            {}
             <TouchableOpacity
               style={styles.supportRow}
               onPress={() =>
@@ -169,7 +169,7 @@ export default function SobreNosotros() {
 
             <View style={styles.rowDivider} />
 
-            {/* Correo electrónico */}
+            {}
             <TouchableOpacity
               style={styles.supportRow}
               onPress={() => abrirEnlace('mailto:soporte@rutaviajera.com?subject=Soporte%20App')}
@@ -187,7 +187,7 @@ export default function SobreNosotros() {
 
             <View style={styles.rowDivider} />
 
-            {/* Central telefónica */}
+            {}
             <TouchableOpacity
               style={styles.supportRow}
               onPress={() => abrirEnlace('tel:+51015550199')}
