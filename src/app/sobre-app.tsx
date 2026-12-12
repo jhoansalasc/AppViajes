@@ -63,14 +63,14 @@ export default function SobreApp() {
       style={styles.background}
       resizeMode="cover"
     >
-      {/* Capa oscura sutil para mantener contraste minimalista */}
+      {}
       <View style={styles.overlay}>
         <ScrollView
           contentContainerStyle={styles.scrollContent}
           showsVerticalScrollIndicator={false}
         >
           <View style={styles.mainWrapper}>
-            {/* Barra superior */}
+            {}
             <View style={styles.topBar}>
               <TouchableOpacity
                 style={styles.backBtn}
@@ -85,7 +85,7 @@ export default function SobreApp() {
               </View>
             </View>
 
-            {/* Bloque Hero minimalista */}
+            {}
             <View style={styles.heroSection}>
               <View style={styles.iconCircle}>
                 <Ionicons name="compass" size={34} color="#FFFFFF" />
@@ -95,7 +95,7 @@ export default function SobreApp() {
                 Tu compañero digital para organizar cada etapa de tus viajes sin complicaciones.
               </Text>
 
-              {/* Selector dinámico de paisaje de fondo */}
+              {}
               <View style={styles.sceneSwitcher}>
                 {FONDOS_DINAMICOS.map((item) => {
                   const selected = item.id === fondoActivo.id;
@@ -120,7 +120,7 @@ export default function SobreApp() {
               </View>
             </View>
 
-            {/* Tarjeta minimalista de características */}
+            {}
             <View style={styles.glassCard}>
               <Text style={styles.cardHeader}>¿Qué puedes hacer en la app?</Text>
 
@@ -143,7 +143,7 @@ export default function SobreApp() {
               ))}
             </View>
 
-            {/* Botón principal */}
+            {}
             <TouchableOpacity
               style={styles.ctaButton}
               onPress={() => router.replace('/inicio')}
