@@ -64,7 +64,7 @@ export default function Signup() {
         showsVerticalScrollIndicator={false}
         keyboardShouldPersistTaps="handled"
       >
-        {/* Cabecera azul */}
+        {}
         <View style={styles.header}>
           <View style={styles.logoBadge}>
             <Ionicons name="person-add" size={32} color="#2563EB" />
@@ -73,9 +73,9 @@ export default function Signup() {
           <Text style={styles.subtitle}>Regístrate para empezar a planificar tus viajes</Text>
         </View>
 
-        {/* Tarjeta del formulario */}
+        {}
         <View style={styles.card}>
-          {/* Nombres */}
+          {}
           <View style={styles.inputGroup}>
             <Text style={styles.label}>Nombres</Text>
             <View style={styles.inputWrapper}>
@@ -90,7 +90,7 @@ export default function Signup() {
             </View>
           </View>
 
-          {/* Celular */}
+          {}
           <View style={styles.inputGroup}>
             <Text style={styles.label}>Celular</Text>
             <View style={styles.inputWrapper}>
@@ -106,7 +106,7 @@ export default function Signup() {
             </View>
           </View>
 
-          {/* Email */}
+          {}
           <View style={styles.inputGroup}>
             <Text style={styles.label}>Correo electrónico</Text>
             <View style={styles.inputWrapper}>
@@ -123,7 +123,7 @@ export default function Signup() {
             </View>
           </View>
 
-          {/* Contraseña */}
+          {}
           <View style={styles.inputGroup}>
             <Text style={styles.label}>Contraseña</Text>
             <View style={styles.inputWrapper}>
@@ -146,7 +146,7 @@ export default function Signup() {
             </View>
           </View>
 
-          {/* Botón Registrarme */}
+          {}
           <TouchableOpacity
             style={[styles.primaryButton, loading && styles.primaryButtonDisabled]}
             onPress={handleRegistro}
@@ -158,7 +158,7 @@ export default function Signup() {
             </Text>
           </TouchableOpacity>
 
-          {/* Enlace a Login */}
+          {}
           <View style={styles.footerGroup}>
             <Text style={styles.footerPrompt}>¿Ya tienes una cuenta? </Text>
             <TouchableOpacity onPress={() => router.replace('/login')}>
