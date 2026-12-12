@@ -86,7 +86,7 @@ export default function CrearViaje() {
         showsVerticalScrollIndicator={false}
         keyboardShouldPersistTaps="handled"
       >
-        {/* Cabecera azul */}
+        {}
         <View style={styles.header}>
           <View style={styles.logoBadge}>
             <Ionicons name="map-outline" size={32} color="#2563EB" />
@@ -95,9 +95,9 @@ export default function CrearViaje() {
           <Text style={styles.subtitle}>Registra tu destino y genera tu lista inicial</Text>
         </View>
 
-        {/* Tarjeta del formulario */}
+        {}
         <View style={styles.card}>
-          {/* Destino */}
+          {}
           <View style={styles.inputGroup}>
             <Text style={styles.label}>Destino</Text>
             <View style={styles.inputWrapper}>
@@ -112,7 +112,7 @@ export default function CrearViaje() {
             </View>
           </View>
 
-          {/* Fecha Inicio */}
+          {}
           <View style={styles.inputGroup}>
             <Text style={styles.label}>Fecha de inicio (AAAA-MM-DD)</Text>
             <View style={styles.inputWrapper}>
@@ -127,7 +127,7 @@ export default function CrearViaje() {
             </View>
           </View>
 
-          {/* Fecha Fin */}
+          {}
           <View style={styles.inputGroup}>
             <Text style={styles.label}>Fecha de fin (AAAA-MM-DD)</Text>
             <View style={styles.inputWrapper}>
@@ -142,7 +142,7 @@ export default function CrearViaje() {
             </View>
           </View>
 
-          {/* Tipo de Viaje */}
+          {}
           <View style={styles.inputGroup}>
             <Text style={styles.label}>Tipo de viaje</Text>
             <View style={styles.tipoRow}>
@@ -188,7 +188,7 @@ export default function CrearViaje() {
             </View>
           </View>
 
-          {/* Botón Guardar */}
+          {}
           <TouchableOpacity
             style={[styles.primaryButton, loading && styles.primaryButtonDisabled]}
             onPress={handleGuardarViaje}
@@ -201,7 +201,7 @@ export default function CrearViaje() {
             </Text>
           </TouchableOpacity>
 
-          {/* Botón Volver */}
+          {}
           <TouchableOpacity
             style={styles.backButton}
             onPress={() => router.replace('/inicio')}
