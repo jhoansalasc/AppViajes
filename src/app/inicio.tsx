@@ -9,9 +9,9 @@ import { auth, db } from '../firebase/firebase';
 export default function Inicio() {
   const [viajes, setViajes] = useState<any[]>([]);
   const [loading, setLoading] = useState(false);
-  const [verProximos, setVerProximos] = useState(true); // Pestaña seleccionada
+  const [verProximos, setVerProximos] = useState(true); 
 
-  // Trae los viajes del usuario desde Firestore
+
   const cargarViajes = async () => {
     const user = auth.currentUser;
     if (!user) {
@@ -35,7 +35,6 @@ export default function Inicio() {
     }
   };
 
-  // Carga los viajes al abrir la pantalla
   useEffect(() => {
     cargarViajes();
   }, []);
@@ -45,19 +44,17 @@ export default function Inicio() {
     router.replace('/login');
   };
 
-  // Fecha de hoy en Perú (5 horas menos que la hora UTC)
   const fecha = new Date();
   fecha.setHours(fecha.getHours() - 5);
   const hoy = fecha.toISOString().split('T')[0];
 
-  // Separa los viajes según su fecha final
   const proximos = viajes.filter((v) => v.fechaFin >= hoy);
   const pasados = viajes.filter((v) => v.fechaFin < hoy);
   const listaVisible = verProximos ? proximos : pasados;
 
   return (
     <ScrollView style={styles.pantalla} contentContainerStyle={styles.contenido}>
-      {/* Cabecera */}
+      {}
       <View style={styles.header}>
         <Text style={styles.titulo}>Mis Viajes</Text>
 
@@ -70,7 +67,7 @@ export default function Inicio() {
         </TouchableOpacity>
       </View>
 
-      {/* Tarjeta azul */}
+      {}
       <View style={styles.resumen}>
         <Text style={styles.numero}>{proximos.length}</Text>
         <Text style={styles.resumenTexto}>Viajes próximos</Text>
@@ -80,7 +77,7 @@ export default function Inicio() {
         </TouchableOpacity>
       </View>
 
-      {/* Pestañas */}
+      {}
       <View style={styles.pestanas}>
         <TouchableOpacity
           style={[styles.pestana, verProximos && styles.pestanaActiva]}
@@ -97,12 +94,12 @@ export default function Inicio() {
         </TouchableOpacity>
       </View>
 
-      {/* Mensaje cuando no hay nada que mostrar */}
+      {}
       {listaVisible.length === 0 && (
         <Text style={styles.vacio}>{loading ? 'Cargando...' : 'No hay viajes para mostrar'}</Text>
       )}
 
-      {/* Tarjetas de los viajes */}
+      {}
       {listaVisible.map((item) => (
         <TouchableOpacity
           key={item.id}
