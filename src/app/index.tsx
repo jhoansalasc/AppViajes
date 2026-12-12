@@ -34,7 +34,6 @@ export default function Index() {
       }),
     ]).start();
 
-    // Animación de la barra de progreso (2.8 segundos)
     Animated.timing(progressAnim, {
       toValue: 1,
       duration: 2800,
@@ -42,7 +41,6 @@ export default function Index() {
       useNativeDriver: false,
     }).start();
 
-    // Redirección automática al Login
     const timer = setTimeout(() => {
       router.replace('/login');
     }, 3000);
@@ -57,7 +55,7 @@ export default function Index() {
 
   return (
     <View style={styles.container}>
-      {/* Bloque central animado */}
+      {}
       <Animated.View
         style={[
           styles.centerContent,
@@ -79,7 +77,7 @@ export default function Index() {
         <Text style={styles.subtitle}>Organiza tus destinos en un solo lugar</Text>
       </Animated.View>
 
-      {/* Barra de carga inferior minimalista */}
+      {}
       <View style={styles.footerLoader}>
         <View style={styles.progressTrack}>
           <Animated.View style={[styles.progressFill, { width: progressWidth }]} />
